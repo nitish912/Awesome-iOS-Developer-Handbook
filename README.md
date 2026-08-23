@@ -156,6 +156,7 @@ This is a living list of high-quality resources for learning and mastering iOS d
 ## Newsletters
 
 - [iOS Dev Weekly](https://iosdevweekly.com/) — Curated weekly iOS news by Dave Verwer.
+- [Storefront Brief](https://fortune-insight.onrender.com/shop/brief/index.html) — English weekly on iOS/indie App Store fees, ASO, and storefront ops ([RSS](https://fortune-insight.onrender.com/shop/brief/feed.xml), [Issue 1](https://fortune-insight.onrender.com/shop/brief/issue-001-en.html)).
 - [Swift Weekly Brief](https://swiftweekly.github.io/) — Swift language and open-source ecosystem updates.
 - [This Week in Swift](https://twis.dev/) — Community roundup.
 
