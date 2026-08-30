@@ -100,6 +100,7 @@ This is a living list of high-quality resources for learning and mastering iOS d
 
 ## Testing
 
+- [Agent QA](https://github.com/vostride/agent-qa) — Natural-language QA for web and mobile apps, with execution memory and adaptation to UI changes.
 - [XCTest documentation](https://developer.apple.com/documentation/xctest)
 - [Swift Testing](https://developer.apple.com/documentation/testing) — Apple's modern testing framework (successor to XCTest for many use cases).
 - [Quick & Nimble](https://github.com/Quick/Quick) — BDD-style testing framework for Swift.
